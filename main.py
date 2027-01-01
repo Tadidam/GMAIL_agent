@@ -1,4 +1,4 @@
-import sys
-import requests
+from auth import get_credentials
 
-print("\n".join(sys.path))
+credentials = get_credentials()
+print(credentials)
